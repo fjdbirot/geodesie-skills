@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.geodesie/mcp",
+  "title": "geodesie.fr",
+  "description": "Géodésie française : conversion de coordonnées, géoïde, altération, articles sourcés et cités.",
+  "version": "1.0.0",
+  "websiteUrl": "https://geodesie.fr/metropole/developpeurs",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://geodesie.fr/mcp" }
+  ]
+}
